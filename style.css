@@ -1,0 +1,24 @@
+
+.sec{
+    display: none;
+}
+#sdiv { display: none; }
+#tdiv { display: none; }
+#div4 { display: none; }
+
+
+
+
+#fdiv{
+
+width: 400px;
+height: 400px;
+background-color: purple;
+
+}
+
+#finput{
+    width: 100px;
+    height: 40px;
+    background-color: azure;
+}
